@@ -1,0 +1,11 @@
+# Dependências
+node_modules/
+
+# Build (TypeScript)
+dist/
+build/
+out/
+
+# Arquivos compilados TS
+*.js
+*.js.map
